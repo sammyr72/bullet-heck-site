@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gib Jam: monster hordes on your coffee table, for Meta Quest</title>
-<meta name="description" content="Gib Jam is a mixed-reality shooter for Meta Quest 3 and 3S. Sit down at any table and mow through ten levels of goblins, hobgoblins, trolls and stirges that bleed every colour but red.">
+<meta name="description" content="Gib Jam is a mixed-reality shooter for Meta Quest 3 and 3S. Sit down at your own table or one of ours, mow through three acts of goblins, cultists, giants and worse, and find out what&rsquo;s behind the dragon.">
 <meta property="og:title" content="Gib Jam">
-<meta property="og:description" content="Goblins are marching across your coffee table, and you have the only gun. Mixed reality for Meta Quest 3 and 3S.">
+<meta property="og:description" content="Your coffee table is full of monsters, and you have the only gun. Mixed reality for Meta Quest 3 and 3S.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sammyr72.github.io/bullet-heck-site/">
 <!-- absolute: social sites do not follow relative image paths -->
@@ -27,7 +27,8 @@
   <a class="name" href="#main">Gib Jam</a>
   <nav aria-label="Main">
     <a href="#monsters">Monsters</a>
-    <a href="#levels">Levels</a>
+    <a href="#acts">Three acts</a>
+    <a href="#dungeon">The dungeon</a>
     <a href="#need">What you need</a>
     <a href="privacy.html">Privacy</a>
   </nav>
@@ -35,10 +36,10 @@
 
 <main id="main">
 <section class="table" aria-label="Gib Jam">
-  <canvas id="table" role="img" aria-label="A small working copy of the game. Goblins, kobolds, hobgoblins and bugbears march down a white table towards a figure in a yellow hazmat suit, who shoots them, and their coloured blood stays where it lands."></canvas>
+  <canvas id="table" role="img" aria-label="A small working copy of the game. Goblins, kobolds, cultists, bandits, spiders and bugbears come over every edge of a white table at a figure in a yellow hazmat suit, who shoots them. Their blood stays where it lands until a parchment map rolls out over it and takes it away."></canvas>
   <div class="sign"><div>
-    <h1>Goblins are marching across your coffee table.</h1>
-    <p>You&rsquo;re the one in yellow, and you have the only gun. Gib Jam is a mixed-reality shooter for Meta Quest 3 and 3S, played sitting down at whatever table you own.</p>
+    <h1>Your coffee table is full of monsters.</h1>
+    <p>You&rsquo;re the one in yellow, and you have the only gun. Gib Jam is a mixed-reality shooter for Meta Quest 3 and 3S, played sitting down at your own table or one of ours.</p>
     <span class="go" data-store-link>Coming to Meta Quest</span>
   </div></div>
   <div class="mop">
@@ -50,13 +51,15 @@
 
 <section class="mow">
   <div class="wide">
-    <div class="you"><img src="img/hazmat.webp" width="593" height="1000" alt="You: a small figure in a sealed yellow hazmat suit, holding a gun."></div>
+    <div class="you"><img src="img/hazmat.webp" width="306" height="528" alt="You: a small figure in a sealed yellow hazmat suit with a black visor, holding a gun."></div>
     <div class="say">
       <h2>Mow them down. They hardly ever shoot back.</h2>
-      <p>This isn&rsquo;t a game about dodging bullets. It&rsquo;s about crowds. Everything except the gnolls has to walk, run or fly into you to hurt you, so your job is to make sure it doesn&rsquo;t get there.</p>
+      <p>This is a game about crowds, not about dodging bullets. Only the gnolls have bows, and there are never more than three of them. Nearly everybody else has to walk, run, jump or fly into you to hurt you, so your job is to make sure they don&rsquo;t get there.</p>
       <ul>
-        <li><h3>Nobody bleeds red</h3><p>Every kind of monster has a colour of its own, so you can read the whole fight off the table afterwards. There are no humans in it.</p></li>
-        <li><h3>Nothing gets cleaned up</h3><p>Every splash stays where it fell, level after level. Then you take the headset off, and your table is spotless.</p></li>
+        <li><h3>It stays where it lands</h3><p>Nothing is cleaned up while you&rsquo;re in a room, and it builds up on your suit. When the room is clear, a parchment map rolls out over the whole mess and takes it away. Take the headset off and your table is spotless.</p></li>
+        <li><h3>Upgrades stack</h3><p>Every fight you win gets you one of three. Most of them stop at one or two. The first you take past its limit becomes your speciality for that run, and goes on to four or five.</p></li>
+        <li><h3>Twenty-eight guns</h3><p>You start with a repeater. Campfires offer thirteen others, such as a railgun, a flamethrower, sawblades that come back, and a wand that does something different every time. The other fourteen are lost, and you have to go and find them.</p></li>
+        <li><h3>Bosses throw monsters</h3><p>They don&rsquo;t fire bullets. They fling rats, kobolds and skeletons at you in patterns. Whatever you don&rsquo;t shoot out of the air gets up where it lands and comes for you. Every bullet you put in a boss leaves a wound and knocks a piece off.</p></li>
       </ul>
     </div>
   </div>
@@ -64,107 +67,126 @@
 
 <section id="monsters">
   <div class="wide">
-    <h2>Eight monsters, drawn to scale</h2>
-    <p class="lead">You&rsquo;re 55 mm tall in there, a little taller than a chess pawn. The troll looks down on you.</p>
-    <ul class="beasts">
-      <li>
-        <div class="it" style="--w:34.6"><svg viewBox="-1.3 -1.3 2.6 2.6" aria-hidden="true"><use href="#s0" x="-1.3" y="-1.3" width="2.6" height="2.6" fill="var(--goblin)"/></svg><img src="img/goblin.webp" alt="" loading="lazy"></div>
-        <h3>Goblin</h3>
-        <p>Bleeds violet. The crowd. It marches straight past you, until it learns better.</p>
-      </li>
-      <li>
-        <div class="it" style="--w:19.6"><svg viewBox="-1.3 -1.3 2.6 2.6" aria-hidden="true"><use href="#s1" x="-1.3" y="-1.3" width="2.6" height="2.6" fill="var(--kobold)"/></svg><img src="img/kobold.webp" alt="" loading="lazy"></div>
-        <h3>Kobold</h3>
-        <p>Bleeds cobalt. Quick, and never alone. The pack spreads out on its way in, then closes.</p>
-      </li>
-      <li>
-        <div class="it" style="--w:44.5"><svg viewBox="-1.3 -1.3 2.6 2.6" aria-hidden="true"><use href="#s2" x="-1.3" y="-1.3" width="2.6" height="2.6" fill="var(--hobgoblin)"/></svg><img src="img/hobgoblin.webp" alt="" loading="lazy"></div>
-        <h3>Hobgoblin</h3>
-        <p>Bleeds green. The soldier. Waits on your flank until the others are ready, then all at once.</p>
-      </li>
-      <li>
-        <div class="it" style="--w:57.9"><svg viewBox="-1.3 -1.3 2.6 2.6" aria-hidden="true"><use href="#s3" x="-1.3" y="-1.3" width="2.6" height="2.6" fill="var(--bugbear)"/></svg><img src="img/bugbear.webp" alt="" loading="lazy"></div>
-        <h3>Bugbear</h3>
-        <p>Bleeds orange. The bruiser. Shoulders through the goblins, and takes six shots to stop.</p>
-      </li>
-      <li>
-        <div class="it" style="--w:55.9"><svg viewBox="-1.3 -1.3 2.6 2.6" aria-hidden="true"><use href="#s4" x="-1.3" y="-1.3" width="2.6" height="2.6" fill="var(--troll)"/></svg><img src="img/troll.webp" alt="" loading="lazy"></div>
-        <h3>Troll</h3>
-        <p>Bleeds teal. Needs fourteen shots. Stop shooting before then and it heals.</p>
-      </li>
-      <li>
-        <div class="it" style="--w:31.4"><svg viewBox="-1.3 -1.3 2.6 2.6" aria-hidden="true"><use href="#s5" x="-1.3" y="-1.3" width="2.6" height="2.6" fill="var(--gnoll)"/></svg><img src="img/gnoll.webp" alt="" loading="lazy"></div>
-        <h3>Gnoll</h3>
-        <p>Bleeds sky blue. The only one that shoots, and there are never more than three.</p>
-      </li>
-      <li>
-        <div class="it fly" style="--w:50.2"><svg viewBox="-1.3 -1.3 2.6 2.6" aria-hidden="true"><use href="#s0" x="-1.3" y="-1.3" width="2.6" height="2.6" fill="var(--stirge)"/></svg><img src="img/stirge.webp" alt="" loading="lazy"></div>
-        <h3>Stirge</h3>
-        <p>Bleeds hot pink. Half bat, half mosquito. They flock like starlings, then a bright strand dives at you.</p>
-      </li>
-      <li>
-        <div class="it" style="--w:101.1"><svg viewBox="-1.3 -1.3 2.6 2.6" aria-hidden="true"><use href="#s1" x="-1.30" y="-1.20" width="1.7" height="1.7" fill="var(--goblin)"/><use href="#s2" x="-0.30" y="-1.20" width="1.6" height="1.6" fill="var(--stirge)"/><use href="#s3" x="-1.30" y="-0.35" width="1.6" height="1.6" fill="var(--kobold)"/><use href="#s4" x="-0.35" y="-0.40" width="1.7" height="1.7" fill="var(--hobgoblin)"/><use href="#s5" x="-0.75" y="-0.70" width="1.5" height="1.5" fill="var(--bugbear)"/></svg><img src="img/mouther.webp" alt="" loading="lazy"></div>
-        <h3>Gibbering mouther</h3>
-        <p>Bleeds everybody. The boss. It is all mouths, and it spits up kobolds.</p>
-      </li>
+    <h2>Twenty-four enemies, and four of them are people</h2>
+    <p class="lead">You&rsquo;re 55 mm tall in there, a little taller than a chess pawn. Everybody is drawn to the same scale as you, except in the last picture. They wouldn&rsquo;t fit.</p>
+    <div class="cast">
+      <h3>Small</h3>
+      <ul>
+        <li><img src="img/goblin.webp" width="68" height="74" alt="" loading="lazy"><div><h4>Goblin</h4><p>Dies at a touch. There are more behind it.</p></div></li>
+        <li><img src="img/kobold.webp" width="50" height="62" alt="" loading="lazy"><div><h4>Kobold</h4><p>Quick, and never alone.</p></div></li>
+        <li><img src="img/rat.webp" width="43" height="28" alt="" loading="lazy"><div><h4>Giant rat</h4><p>They come by the hundred.</p></div></li>
+        <li><img src="img/stirge.webp" width="60" height="60" alt="" loading="lazy"><div><h4>Stirge</h4><p>They flock like starlings, then a bright strand dives at you.</p></div></li>
+      </ul>
+      <h3>About your size</h3>
+      <ul>
+        <li class="you"><img src="img/you.webp" width="72" height="116" alt="" loading="lazy"><div><h4>You</h4><p>In yellow. Nobody ever sees who&rsquo;s inside.</p></div></li>
+        <li><img src="img/cultist.webp" width="60" height="115" alt="" loading="lazy"><div><h4>Cultist</h4><p>A ring of them closes in all round you.</p></div></li>
+        <li><img src="img/bandit.webp" width="68" height="114" alt="" loading="lazy"><div><h4>Bandit</h4><p>Two gangs, one on each side, both at once.</p></div></li>
+        <li><img src="img/berserker.webp" width="120" height="124" alt="" loading="lazy"><div><h4>Berserker</h4><p>Hit one and it gets faster.</p></div></li>
+        <li><img src="img/knight.webp" width="105" height="139" alt="" loading="lazy"><div><h4>Knight</h4><p>The shield stops shots from in front.</p></div></li>
+        <li><img src="img/hobgoblin.webp" width="82" height="116" alt="" loading="lazy"><div><h4>Hobgoblin</h4><p>Marches in step.</p></div></li>
+        <li><img src="img/gnoll.webp" width="101" height="120" alt="" loading="lazy"><div><h4>Gnoll</h4><p>The only one with a bow.</p></div></li>
+        <li><img src="img/skeleton.webp" width="48" height="101" alt="" loading="lazy"><div><h4>Skeleton</h4><p>Quick.</p></div></li>
+        <li><img src="img/zombie.webp" width="59" height="110" alt="" loading="lazy"><div><h4>Zombie</h4><p>Slow, and hard to stop.</p></div></li>
+        <li><img src="img/ghoul.webp" width="65" height="79" alt="" loading="lazy"><div><h4>Ghoul</h4><p>Crouches, then jumps.</p></div></li>
+        <li><img src="img/hellhound.webp" width="57" height="67" alt="" loading="lazy"><div><h4>Hell hound</h4><p>Small, quick and on fire.</p></div></li>
+        <li><img src="img/spider.webp" width="140" height="89" alt="" loading="lazy"><div><h4>Giant spider</h4><p>Darts, stops, darts.</p></div></li>
+      </ul>
+      <h3>Big</h3>
+      <ul>
+        <li><img src="img/bugbear.webp" width="118" height="121" alt="" loading="lazy"><div><h4>Bugbear</h4><p>Shoves through everybody else to get to you.</p></div></li>
+        <li><img src="img/troll.webp" width="130" height="177" alt="" loading="lazy"><div><h4>Troll</h4><p>Stop shooting it and it heals.</p></div></li>
+        <li><img src="img/minotaur.webp" width="160" height="189" alt="" loading="lazy"><div><h4>Minotaur</h4><p>Paws the ground, then charges in a straight line.</p></div></li>
+        <li class="two"><img src="img/owlbear-ogre.webp" width="385" height="263" alt="" loading="lazy"><div><h4>Owlbear and ogre</h4><p>The owlbear charges. The ogre clubs the spot where you were standing.</p></div></li>
+      </ul>
+      <h3>Really big</h3>
+      <figure>
+        <img src="img/giants.webp" width="1167" height="440" alt="From left to right: a hill giant with a club, a purple mound of eyes and mouths, a purple worm rearing up, and a red dragon with its wings spread. You stand beside them in yellow, about as tall as the dragon&rsquo;s foot is long." loading="lazy">
+        <figcaption>That&rsquo;s you on the right.</figcaption>
+      </figure>
+      <ul class="names">
+        <li><h4>Hill giant</h4><p>His club comes down on a quarter of the table. Get off the red circle.</p></li>
+        <li><h4>Gibbering mouther</h4><p>Boss of the first act. It spits up whoever it ate.</p></li>
+        <li><h4>Purple worm</h4><p>Boss of the second. It goes under the table and comes up beneath you.</p></li>
+        <li><h4>Red dragon</h4><p>Boss of the third. It breathes fire, flies, and lands on you.</p></li>
+      </ul>
+    </div>
+    <h3 class="bleed">What they bleed</h3>
+    <ul class="blood">
+      <li><svg aria-hidden="true"><use href="#s0" fill="#cf1a20"/></svg><span><b>Red</b> most of them</span></li>
+      <li><svg aria-hidden="true"><use href="#s1" fill="#4f8a12"/></svg><span><b>Green</b> gnolls, and darker for trolls</span></li>
+      <li><svg aria-hidden="true"><use href="#s2" fill="#1f7f96"/></svg><span><b>Blue</b> giant spiders</span></li>
+      <li><svg aria-hidden="true"><use href="#s3" fill="#d9540c"/></svg><span><b>Orange</b> hell hounds</span></li>
+      <li><svg aria-hidden="true"><use href="#s4" fill="#7a1fb0"/></svg><span><b>Violet</b> the worm</span></li>
+      <li><svg aria-hidden="true"><use href="#s5" fill="#1d1512"/></svg><span><b>Black</b> zombies, ghouls and the mouther</span></li>
     </ul>
   </div>
 </section>
 
-<section class="levels" id="levels">
+<section class="levels" id="acts">
   <div class="wide">
-    <h2>Ten levels, and the horde gets cleverer</h2>
+    <h2>Three acts, and a different map every run</h2>
+    <p class="lead">Clear a room and one, two or three of its doors open. The rune over each one says what&rsquo;s behind it: another horde, something big, a campfire, or a question mark. Pick one, and the map rolls out across your table to show where you&rsquo;re going. If your suit bursts, you start again.</p>
+    <div class="pair">
+      <figure><img src="img/map.webp" width="960" height="468" alt="A parchment map of The Lurking Fear laid over the whole table. A red line runs from the last room to the next one, and blood is soaking up through it." loading="lazy"><figcaption>The map. That&rsquo;s the last room soaking through.</figcaption></figure>
+      <figure><img src="img/sleeper.webp" width="960" height="468" alt="A giant asleep in the middle of the table between two upgrades. A sign over it says: take one, quietly." loading="lazy"><figcaption>What was behind one of the question marks.</figcaption></figure>
+    </div>
     <div class="act">
-      <img src="img/blind.webp" width="1400" height="700" alt="Goblins in ranks march down a wooden table splashed with violet, with bugbears among them and a figure in a yellow suit firing." loading="lazy">
+      <img src="img/warrens.webp" width="1280" height="624" alt="A purple mound covered in yellow eyes and mouths full of teeth towers over the figure in yellow, while rats and goblins land all round it." loading="lazy">
       <div>
-        <h3>They&rsquo;re blind</h3>
-        <ol start="1">
-          <li>Goblins<span>They have not seen you.</span></li>
-          <li>More Goblins<span>And a gnoll with a bow.</span></li>
-          <li>Stampede<span>Bugbears behind them. Still blind, not slow any more.</span></li>
-        </ol>
+        <h3>The Lurking Fear</h3>
+        <p>Goblins, rats, cutthroats and a congregation that has been praying for you. Dust hangs in the torchlight, in your actual room.</p>
+        <p class="boss"><b>At the end</b> The gibbering mouther</p>
       </div>
     </div>
     <div class="act">
-      <img src="img/awake.webp" width="1400" height="700" alt="Kobolds close in from every side over a table covered in cobalt splashes." loading="lazy">
+      <img src="img/graveyard.webp" width="1280" height="624" alt="A purple worm as thick as a doorway rears up out of a hole in the middle of a wooden table, flinging skeletons, with the figure in yellow behind it." loading="lazy">
       <div>
-        <h3>They notice</h3>
-        <ol start="4">
-          <li>They Smell You<span>Come close and they turn.</span></li>
-          <li>The Pack<span>Kobolds. Now they are hunting.</span></li>
-        </ol>
+        <h3>Graveyard Shift</h3>
+        <p>The dead get up, spiders come down, and the stirges fly as one flock. Fog rolls over your floor, and there&rsquo;s lightning in it.</p>
+        <p class="boss"><b>At the end</b> The purple worm</p>
       </div>
     </div>
     <div class="act">
-      <img src="img/organised.webp" width="1400" height="700" alt="Hobgoblins with shields and spears crowd in from both ends of a table splashed green and violet." loading="lazy">
+      <img src="img/keep.webp" width="1280" height="624" alt="A red dragon as wide as half the table beats its wings over the figure in yellow, with fire and a flock of small winged creatures between them." loading="lazy">
       <div>
-        <h3>They cooperate</h3>
-        <ol start="6">
-          <li>Pincer<span>Hobgoblins. They wait for each other.</span></li>
-          <li>Taking Turns<span>Surrounded. And trolls heal: do not stop shooting.</span></li>
-        </ol>
+        <h3>Abandon All Hope</h3>
+        <p>Knights, giants and everything that lives in the dark. They&rsquo;ve stopped using the doors: now they come from every side. Embers rise to your ceiling.</p>
+        <p class="boss"><b>At the end</b> The red dragon</p>
       </div>
     </div>
-    <div class="act">
-      <img src="img/airborne.webp" width="1400" height="700" alt="A dense flock of stirges wheels over a table splashed hot pink while two more flocks gather behind." loading="lazy">
-      <div>
-        <h3>They fly</h3>
-        <ol start="8">
-          <li>Murmuration<span>Stirges. Watch for the strand that brightens.</span></li>
-          <li>Weather<span>Two flocks, and a warband walking under them.</span></li>
-        </ol>
-      </div>
+  </div>
+</section>
+
+<section class="below" id="dungeon">
+  <div class="wide">
+    <h2>There&rsquo;s something behind the dragon</h2>
+    <p class="lead">Kill it and the wall behind it cracks. Kill it in three different runs and the wall comes down. After that, it comes down every time.</p>
+    <img class="deep" src="img/dungeon.webp" width="1280" height="501" alt="A dark stone dungeon laid out on the table, seen from above. The figure in yellow lights up one corner. Two packs of goblins wait in the torchlight, and a hill giant stands behind the far wall." loading="lazy">
+    <ul class="facts">
+      <li><h3>Eleven floors</h3><p>They&rsquo;re different every time, and harder the deeper you go. You see only what you could see from where you&rsquo;re standing. Torches, fires and your own shots light the rest.</p></li>
+      <li><h3>Traps, secrets and chests</h3><p>Spikes, fire, false floors, and walls that come down if you shoot them. Some of the chests have teeth.</p></li>
+      <li><h3>What you find is yours</h3><p>Die down there and your run is over, like anywhere else. Any gun you&rsquo;ve found is yours for good, and can turn up in every run after that.</p></li>
+    </ul>
+    <div class="pair">
+      <figure><img src="img/mimics.webp" width="960" height="385" alt="A violet crystal cave. The figure in yellow fires black holes ringed with light at treasure chests that have grown teeth." loading="lazy"><figcaption>Event Horizon fires black holes. Those were treasure chests.</figcaption></figure>
+      <figure><img src="img/pulse.webp" width="960" height="385" alt="A cave lit by green fungus. Dozens of glowing blue and white bolts fly down a corridor and light up its walls." loading="lazy"><figcaption>The Pulse Blaster lights the corridor as it goes.</figcaption></figure>
     </div>
-    <div class="act">
-      <img src="img/hungry.webp" width="1400" height="700" alt="A purple monster covered in eyes and mouths faces the yellow suit across a ruined table." loading="lazy">
-      <div>
-        <h3>It&rsquo;s hungry</h3>
-        <ol start="10">
-          <li>The Gibbering Mouther<span>This one is all mouths.</span></li>
-        </ol>
-      </div>
-    </div>
-    <p class="note">These pictures come from the desktop test version, which plays on a pretend wooden table. In the headset it&rsquo;s your own. The game is still being made, and the monsters will get better looking, if that&rsquo;s the word.</p>
+    <p class="more">Under the eleventh floor there&rsquo;s something else. You&rsquo;ll have to go and look.</p>
+    <p class="more">The pictures on this page come from the desktop test version, which plays on a pretend table. In the headset it&rsquo;s in your own room. The game is still being made.</p>
+  </div>
+</section>
+
+<section class="supers">
+  <div class="wide">
+    <h2>Twenty super weapons, one use each</h2>
+    <p class="lead">Monsters drop them. You carry one at a time, and it lasts five to nine seconds.</p>
+    <ul>
+      <li><img src="img/mower.webp" width="1100" height="733" alt="The figure in yellow drives a green ride-on mower towards a crowd of zombies and skeletons." loading="lazy"><h3>Lawn Care</h3><p>You&rsquo;re on a mower.</p></li>
+      <li><img src="img/hold.webp" width="1100" height="733" alt="A huge glowing clock face lies on the table with the figure in yellow at its centre, surrounded by shots hanging in the air. Zombies stand frozen round the edge." loading="lazy"><h3>Time Enough at Last</h3><p>Time stops. Your gun doesn&rsquo;t, and the shots hang in the air until it starts again.</p></li>
+      <li><img src="img/dontlook.webp" width="1100" height="733" alt="Beams of white light burst out of a crowd of zombies and skeletons, with small white skulls floating up from them." loading="lazy"><h3>Don&rsquo;t Look Now</h3><p>You rise off the table, and white light bursts out of everybody&rsquo;s chest.</p></li>
+    </ul>
+    <p class="more">There&rsquo;s also a rain of anvils, a mirror ball they can&rsquo;t help dancing to, a twister on a lead, a plughole, and a purple worm that&rsquo;s on your side for once.</p>
   </div>
 </section>
 
@@ -176,16 +198,17 @@
       <rect x="22.5" y="30" width="51" height="36" rx="1.5" fill="var(--white)" stroke="var(--ink)" stroke-width=".9"/>
       <text x="4" y="8">Full size from here</text><text class="soft" x="4" y="12.6">96 &times; 66 cm (38 &times; 26 in)</text>
       <text x="26" y="37.5">Smallest that works</text><text class="soft" x="26" y="42.1">51 &times; 36 cm (20 &times; 14 in)</text>
-      <image href="img/hazmat.webp" x="46.5" y="55.2" width="3.06" height="5.19"/>
+      <image href="img/you.webp" x="46.4" y="55.6" width="3.4" height="5.5"/>
       <text x="48" y="74" text-anchor="middle">You sit here</text>
     </svg>
     <dl>
       <dt>Headset</dt><dd>Meta Quest 3 or 3S</dd>
-      <dt>Table</dt><dd>Any flat one with room on it. You show the game where its edges are by touching it.</dd>
+      <dt>Table</dt><dd>Any flat one with room on it. The headset finds it, and you say whether it got it right. If it can&rsquo;t, you touch two corners and the far edge instead. On a big table the game grows by up to half.</dd>
+      <dt>No table?</dt><dd>Use one of ours. It comes in three sizes, from 80 &times; 56 cm to 148 &times; 98 cm, in oak, walnut or cherry. Put it where you like, and tilt it up if you&rsquo;re lying back.</dd>
       <dt>Seat</dt><dd>A sofa or a chair. You never have to stand up.</dd>
-      <dt>Controls</dt><dd>Both controllers. Left stick moves, right stick shoots.</dd>
+      <dt>Controls</dt><dd>Both controllers. Left stick moves, right stick shoots, X sets off your super weapon. Y opens the options.</dd>
       <dt>Players</dt><dd>One. There&rsquo;s no account to make with us.</dd>
-      <dt>Who for</dt><dd>Adults. It&rsquo;s gory, in every colour but red.</dd>
+      <dt>Who for</dt><dd>Adults. It&rsquo;s very gory, and some of the people who come apart are human.</dd>
     </dl>
   </div>
 </section>
