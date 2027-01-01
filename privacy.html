@@ -26,7 +26,7 @@
       <dt>Game</dt><dd>Gib Jam, for Meta Quest</dd>
       <dt>Developer</dt><dd>Baglunch Games</dd>
       <dt>Contact</dt><dd><a href="mailto:baglunchgames@gmail.com">baglunchgames@gmail.com</a></dd>
-      <dt>Effective</dt><dd>25 December 2026</dd>
+      <dt>Effective</dt><dd>1 January 2027</dd>
     </dl>
   </div>
 </section>
@@ -37,17 +37,19 @@
       <h2>The short version</h2>
       <p>Gib Jam has no accounts, no adverts, no online play and nothing to buy inside the game. We never learn your name.</p>
       <p>The game gets no pictures of your room. With your permission it measures two things: where your table is, and roughly how big the room is, so that echoes fit it. It does that on your headset, doesn&rsquo;t send us the results, and forgets them when you close the game, apart from two lines in the headset&rsquo;s own log that are described below.</p>
+      <p>The game saves one small file on your headset, so that it remembers your progress and any table of ours you set up. It never sends that file to us or to anyone else.</p>
       <p>The game is made with the Unity engine and with software from Meta. When your headset is online, that software sends Unity and Meta some technical information about your headset and about how the game is running. That is all the game sends to anyone.</p>
     </div>
 
     <h2>Your room, your table and your movements</h2>
     <p><strong>Pictures.</strong> Gib Jam shows your real room behind the game. Your headset does that itself. The game has no access to the cameras and never receives, records or sends pictures of you or your home.</p>
-    <p><strong>What it asks for.</strong> Your headset can sense how far away things are. The first time you play, it asks whether the game may use that, which Meta calls spatial data. If you say yes, the game can ask how far it is to the nearest surface in a given direction. The answer is one point and which way the surface there faces. It isn&rsquo;t a picture, and the game doesn&rsquo;t build a model of your room out of the answers. The same permission would let a game read the room layout you may have saved on your headset. Gib Jam doesn&rsquo;t.</p>
-    <p><strong>Your table.</strong> The game looks for a flat surface in front of you, for up to 15 seconds at a time. It works out that surface&rsquo;s position, height, size and direction, lights it up, and asks whether it got it right. It does this again if you ask it to, or if the headset loses track of where it is.</p>
-    <p><strong>The size of your room.</strong> For about the first minute after that, the game checks the distance to a few surfaces, four times a second, in whichever direction you happen to be looking. From those it works out roughly how wide, long and high the room is and where its middle is. It uses that for one thing: making echoes sound as they would in your room. Then it stops measuring.</p>
+    <p><strong>What it asks for.</strong> Your headset can sense how far away things are. The first time the game needs that, it asks whether it may. Meta calls this spatial data. If you say yes, the game can ask how far it is to the nearest surface in a given direction. The answer is one point and which way the surface there faces. It isn&rsquo;t a picture, and the game doesn&rsquo;t build a model of your room out of the answers. The same permission would let a game read the room layout you may have saved on your headset. Gib Jam doesn&rsquo;t.</p>
+    <p><strong>Your table.</strong> You can play on your own table or on one that the game draws for you. If you choose your own, the game looks for a flat surface in front of you, for up to 15 seconds at a time. It works out that surface&rsquo;s position, height, size and direction, lights it up, and asks whether it got it right. It does this again if you ask it to, or if the headset loses track of where it is.</p>
+    <p><strong>The size of your room.</strong> Whichever table you choose, for about the first minute of play the game checks the distance to a few surfaces, four times a second, in whichever direction you happen to be looking. From those it works out roughly how wide, long and high the room is and where its middle is. It uses that for one thing: making echoes sound as they would in your room. Then it stops measuring.</p>
     <p><strong>Your movements.</strong> While you play, the game uses the position of your headset and controllers.</p>
-    <p><strong>Where all this goes.</strong> It is worked out on your headset and held in memory while the game runs. The game doesn&rsquo;t save it to a file or send it to us, and it is gone when you close the game. There is one exception. The game writes two lines into your headset&rsquo;s own system log: the size and height it fitted your table at, and the width, length and height it worked out for the room. The headset overwrites that log as it fills up, and we don&rsquo;t collect it. We don&rsquo;t know whether Unity&rsquo;s crash reports include recent lines from it. If they do, those few numbers could reach Unity after a crash.</p>
-    <p><strong>If you say no.</strong> The game still works. You touch three points on your table with a controller to show it where the table is, and echoes sound as they would in an ordinary room. Those three points are treated in the same way as everything above. You can change your answer at any time in your headset&rsquo;s settings, under app permissions.</p>
+    <p><strong>Where all this goes.</strong> It is worked out on your headset and held in memory while the game runs. The game doesn&rsquo;t save your own table, your room or your movements to a file, or send them to us, and they are gone when you close the game. There is one exception. The game writes up to two lines into your headset&rsquo;s own system log: the size and height it fitted to your own table, and the width, length and height it worked out for the room. The headset overwrites that log as it fills up, and we don&rsquo;t collect it. We don&rsquo;t know whether Unity&rsquo;s crash reports include recent lines from it. If they do, those few numbers could reach Unity after a crash.</p>
+    <p><strong>One of our tables.</strong> If you play on a table that the game draws, it remembers where you put it, measured from where you sit. That is saved on your headset, as described under &ldquo;What stays on your headset&rdquo; below. It says nothing about your room or your furniture.</p>
+    <p><strong>If you say no.</strong> The game still works. You can play on one of the game&rsquo;s tables, or touch three points on your own with a controller to show the game where it is. Echoes sound as they would in an ordinary room. Those three points are treated in the same way as everything above. You can change your answer at any time in your headset&rsquo;s settings, under app permissions.</p>
     <p>The game doesn&rsquo;t use the microphone, your location, hand tracking, eye tracking or your contacts.</p>
 
     <h2>What Unity receives</h2>
@@ -74,7 +76,15 @@
     <p>We found no measurements of your room or table in them. We don&rsquo;t receive these reports. Meta handles them under <a href="https://www.meta.com/legal/privacy-policy/">its own privacy policy</a>. Playing with Wi-Fi turned off stops them from being sent while you play.</p>
 
     <h2>What stays on your headset</h2>
-    <p>The game doesn&rsquo;t save your scores or settings. The Unity engine keeps a few small files of its own, such as the random IDs above. Uninstalling the game deletes them.</p>
+    <p>The game saves one small file, and reads it the next time you play. It holds:</p>
+    <ul>
+      <li>the last of our tables you used: its size, wood and shade, how high it is, how far it is from where you sit, and how it is turned and tilted</li>
+      <li>how many times you have killed the dragon and how many times you have finished the game</li>
+      <li>the deepest floor you have reached</li>
+      <li>which guns you have found</li>
+    </ul>
+    <p>The file has no name, account or ID in it. The game doesn&rsquo;t send it to us, Unity or Meta, and we can&rsquo;t see it. Your scores aren&rsquo;t saved.</p>
+    <p>The Unity engine keeps a few small files of its own, such as the random IDs above. Uninstalling the game deletes all of these files, and your progress with them.</p>
 
     <h2>If you test the game before release</h2>
     <p>Testers are invited through Meta, by email address. If you give us yours, we use it to invite you and to talk to you about the test, and for nothing else. We delete it when the test ends, or sooner if you ask. Testers must be 18 or over.</p>
@@ -98,6 +108,7 @@
 
     <h2>If this policy changes</h2>
     <p>We&rsquo;ll post the new version here with a new date before any version of the game that collects something new.</p>
+    <p><strong>1 January 2027, for version 0.4.0.</strong> The game now saves your progress, and where you put one of our tables, in a file on your headset. Nothing new is sent to anyone.</p>
     <p><strong>25 December 2026.</strong> The game has a new name. This version describes how the headset finds your table, how the game measures the room for its echoes, and what Meta&rsquo;s software reports.</p>
   </div>
 </section>
